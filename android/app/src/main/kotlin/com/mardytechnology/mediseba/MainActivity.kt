@@ -1,4 +1,4 @@
-package com.example.mediseba_app
+package com.mardytechnology.mediseba
 
 import io.flutter.embedding.android.FlutterActivity
 
